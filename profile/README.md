@@ -1,44 +1,22 @@
 <!-- You read past the surface. So does Rune. -->
 
-<div align="center">
+![The mark of Rune](mark-light.svg#gh-light-mode-only)
+![The mark of Rune](mark-dark.svg#gh-dark-mode-only)
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="mark-dark.svg">
-  <img src="mark-light.svg" width="120" alt="The mark of Rune">
-</picture>
+# Rune
 
-<h3>Rune</h3>
+*meaning, cut to last*
 
-<sub><i>meaning, cut to last</i></sub>
+> A number is only as true as what it means.
 
-<br><br>
+⟡ **Ground** · an answer names what it stands on, or it is not yet an answer.\
+⟡ **Thrift** · spend only what the question is worth.\
+⟡ **Doubt** · knowing when to ask is the larger half of knowing.
 
-**A number is only as true as what it means.**
+---
 
-<br>
+*Runes were cut into stone and wood so that a meaning would outlast the hand that carved it.*
 
-*Ground* — an answer names what it stands on, or it is not yet an answer.<br>
-*Thrift* — spend only what the question is worth.<br>
-*Doubt* — knowing when to ask is the larger half of knowing.
-
-<br>
-
-</div>
-
-<details>
-<summary><sub>why the name</sub></summary>
-
-<br>
-
-Runes were cut into stone and wood so that a meaning would outlast the hand
-that carved it.
-
-</details>
-
-<br>
-
-<div align="center">
+---
 
 **RuneDB** · [runedb.io](https://runedb.io) · hello@runedb.io
-
-</div>
