@@ -1,27 +1,53 @@
-# Rune
+<!-- ᛜ You read past the surface. So does Rune. -->
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="mark-dark.svg">
+  <img src="mark-light.svg" width="120" alt="Ingwaz, the mark of Rune">
+</picture>
+
+<h3>ᚱ ᚢ ᚾ ᛖ</h3>
+
+<sub><i>meaning, cut to last</i></sub>
+
+<br><br>
 
 **A number is only as true as what it means.**
 
-Every company keeps two records of its business. One lives in its databases:
-rows, columns, totals. The other lives in people: which revenue counts
-refunds, why one table stops in May, which customers are only tests. For
-decades the second record lived in conversation, and a person asked before
-trusting a number.
+<br>
 
-An AI agent does not ask. It reads the first record, guesses the second, and
-a guess reads exactly like an answer.
+*Ground* — an answer names what it stands on, or it is not yet an answer.<br>
+*Thrift* — spend only what the question is worth.<br>
+*Doubt* — knowing when to ask is the larger half of knowing.
 
-A rune was a mark cut so that meaning outlived the hand that made it. Rune
-does that for your data. Your data team writes down what your business means,
-in its own repository, and Rune holds every answer to it.
+<br>
 
-- **Rune answers only what it can ground.** Every part of a question maps to
-  evidence, to a definition your team wrote, or to something your agent said.
-  Otherwise, Rune asks.
-- **Every answer says what it stands on,** in one plain line.
-- **Empty is not zero.** Where the data does not reach, Rune says so.
-- **Rune only reads,** inside your own cloud.
+</div>
 
-Your agent asks Rune in business words, over one MCP endpoint.
+<details>
+<summary><sub>why the name</sub></summary>
+
+<br>
+
+Runes were cut into stone and wood so that a meaning would outlast the hand
+that carved it. In the Elder Futhark, the name spells four old words:
+
+| | | |
+| :---: | --- | --- |
+| ᚱ | *raidō* | a journey |
+| ᚢ | *ūruz* | the wild ox, strength |
+| ᚾ | *naudiz* | need |
+| ᛖ | *ehwaz* | the horse |
+
+The mark above is ᛜ *ingwaz*, a rune drawn as a closed shape.
+
+</details>
+
+<br>
+
+<div align="center">
 
 **RuneDB** · [runedb.io](https://runedb.io) · hello@runedb.io
+
+</div>
