@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="120" height="120" role="img" aria-label="The mark of Rune">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="36" height="36" role="img" aria-label="The mark of Rune">
   <style>
     .cut {
       fill: #F2EEE6;
       fill-opacity: 0;
       stroke: #F2EEE6;
-      stroke-width: 1.2;
+      stroke-width: 3;
       stroke-dasharray: 1;
       stroke-dashoffset: 1;
       animation: cut 2.4s cubic-bezier(.6, 0, .2, 1) .3s forwards,
