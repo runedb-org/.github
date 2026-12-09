@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="36" height="36" role="img" aria-label="The mark of Rune">
+  <style>
+    .cut {
+      fill: #F2EEE6;
+      fill-opacity: 0;
+      stroke: #F2EEE6;
+      stroke-width: 3;
+      stroke-dasharray: 1;
+      stroke-dashoffset: 1;
+      animation: cut 2.4s cubic-bezier(.6, 0, .2, 1) .3s forwards,
+                 set 1.2s ease-out 2.5s forwards;
+    }
+    @keyframes cut { to { stroke-dashoffset: 0; } }
+    @keyframes set { to { fill-opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) {
+      .cut { animation: none; stroke-dashoffset: 0; fill-opacity: 1; }
+    }
+  </style>
+  <path class="cut" pathLength="1"
+        d="M50 18 Q62.464 37.536 82 50 Q62.464 62.464 50 82 Q37.536 62.464 18 50 Q37.536 37.536 50 18 Z"/>
+</svg>
