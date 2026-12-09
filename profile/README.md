@@ -10,11 +10,13 @@
 >
 > — Lewis Carroll, *Through the Looking-Glass*, chapter VI
 
-Every business speaks Humpty Dumpty's language. *Revenue*, *active customer*, *last quarter*: each means what someone once chose it to mean, in a query no one rereads. People cope by asking whoever chose.
+**AI accountability over your data.**
 
-A machine has no one to ask. It meets a word, picks a meaning, and returns a number that looks exactly like a true one. A fluent answer to a misread question is the most dangerous kind, because nothing about it looks wrong.
+In Old French, *conter* meant both to count and to tell. To be accountable is to be able to do both: to give a number, and to tell how it came to be. We hold every AI answer over your data to that standard.
 
-Humpty Dumpty asked the right question: which is to be master. Rune's answer is the business itself. Its people write down what their words mean, where the meanings can be read and reviewed. Rune answers only from them, names the ones each answer stands on, asks when a word could mean two things, and spends no more on a question than the question is worth.
+**An answer must give an account of itself:** what it means, what it stands on, and what it leaves out.\
+**Not knowing is an answer.** A machine that says "I cannot say" can be held to account. One that guesses cannot.\
+**Accountability must be cheap.** When checking costs more than trusting, nobody checks.
 
 ---
 
